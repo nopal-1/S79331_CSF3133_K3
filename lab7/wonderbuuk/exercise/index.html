@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nopa | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3. Side Navigation -->
+    <nav class="side-nav">
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#skills">Skills</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Login</a>
+    </nav>
+
+    <main class="content">
+
+        <!-- 1. Transparent Image Text -->
+        <section id="home" class="hero">
+            <img src="images/hero.jpg" alt="Hero background">
+            <div class="overlay-text">
+                <h1>Hi, I'm Nopa</h1>
+                <p>Software Engineering student building clean and interactive web experiences.</p>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card -->
+        <section id="profile" class="panel">
+            <h2>About Me</h2>
+            <div class="profile-card">
+                <img src="images/profile.jpg" alt="Nopa" class="profile-image">
+                <h3 class="profile-name">Nopa</h3>
+                <p class="profile-title">Software Engineering Student</p>
+                <p class="profile-education">Universiti Malaysia Terengganu</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa fa-globe"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-linkedin"></i></a>
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                </div>
+                <button class="contact-btn">Contact</button>
+            </div>
+        </section>
+
+        <!-- 6. Progress Bar (skill levels) -->
+        <section id="skills" class="panel">
+            <h2>My Skills</h2>
+            <div class="skill">
+                <div class="skill-label"><span>HTML</span><span>90%</span></div>
+                <div class="progress-container"><div class="progress-bar" data-level="90"></div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-label"><span>CSS</span><span>80%</span></div>
+                <div class="progress-container"><div class="progress-bar" data-level="80"></div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-label"><span>JavaScript</span><span>70%</span></div>
+                <div class="progress-container"><div class="progress-bar" data-level="70"></div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-label"><span>Java</span><span>75%</span></div>
+                <div class="progress-container"><div class="progress-bar" data-level="75"></div></div>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="panel">
+            <h2>Gallery</h2>
+            <div class="slideshow-container">
+                <div class="slide fade"><img src="images/slide1.jpg" alt="Image 1"></div>
+                <div class="slide fade"><img src="images/slide2.jpg" alt="Image 2"></div>
+                <div class="slide fade"><img src="images/slide3.jpg" alt="Image 3"></div>
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section (FAQ) -->
+        <section id="faq" class="panel">
+            <h2>FAQ</h2>
+            <button class="collapsible">What do you study?</button>
+            <div class="collapse-content">
+                <p>I study Software Engineering at Universiti Malaysia Terengganu.</p>
+            </div>
+            <button class="collapsible">What technologies do you use?</button>
+            <div class="collapse-content">
+                <p>HTML, CSS, JavaScript and Java for coursework and personal projects.</p>
+            </div>
+            <button class="collapsible">How can I contact you?</button>
+            <div class="collapse-content">
+                <p>Use the login form below or the social icons on my profile card.</p>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="contact" class="form-section">
+            <img src="images/form-bg.jpg" alt="Form background">
+            <div class="form-container">
+                <h2>Login</h2>
+                <form action="#" method="post">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Email" required>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter Password" required>
+                    <button type="submit">Login</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

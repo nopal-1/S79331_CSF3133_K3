@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Bar</title>
+    <link rel="stylesheet" href="progress-bar.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Progress Bar Example</h2>
+        <p class="file-name">project-files.zip (120 MB)</p>
+
+        <div class="progress-container" id="progress-container"
+             role="progressbar" aria-valuemin="0" aria-valuemax="100"
+             aria-valuenow="0" title="Click to set progress">
+            <div class="progress-bar low" id="progress-bar"></div>
+            <span class="progress-label" id="progress-label">0%</span>
+        </div>
+
+        <div class="info">
+            <span id="status">Ready</span>
+            <span id="speed">0.0 MB/s</span>
+            <span id="eta">ETA: --</span>
+        </div>
+
+        <div class="buttons">
+            <button id="start-download">Start Download</button>
+            <button id="pause-download" disabled>Pause</button>
+            <button id="increase-progress">+10%</button>
+            <button id="reset-progress" class="reset">Reset</button>
+        </div>
+    </div>
+
+    <script src="progress-bar.js"></script>
+</body>
+</html>
