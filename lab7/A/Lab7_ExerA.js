@@ -1,4 +1,4 @@
-// --- Slideshow ---
+// Slideshow 
 let slideIndex = 0;
 function showSlides() {
   let slides = document.getElementsByClassName("slide");
@@ -12,7 +12,7 @@ function showSlides() {
 }
 showSlides();
 
-// --- Progress bar ---
+//  Progress bar 
 let progress = 0;
 const bar = document.getElementById("bar");
 const joinBtn = document.getElementById("join");
@@ -41,7 +41,7 @@ function updateBar() {
   }
 }
 
-// --- FAQ ---
+// FAQ 
 const collapsibles = document.querySelectorAll(".collapsible");
 collapsibles.forEach(function (btn) {
   btn.addEventListener("click", function () {
