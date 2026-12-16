@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
 
-    /* ---------- Automatic Slideshow ---------- */
+    /*  Automatic Slideshow */
     let slideIndex = 0;
 
     function showSlides() {
@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     showSlides();
 
-    /* ---------- Progress Bars (animate when visible) ---------- */
+    /* Progress Bars (animate when visible) */
     const bars = document.querySelectorAll(".progress-bar");
     const skillsSection = document.getElementById("skills");
 
@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     observer.observe(skillsSection);
 
-    /* ---------- Collapsible Sections ---------- */
+    /* Collapsible Sections */
     const buttons = document.querySelectorAll(".collapsible");
 
     buttons.forEach(function (button) {
