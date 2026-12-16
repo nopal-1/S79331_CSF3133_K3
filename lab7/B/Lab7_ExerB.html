@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KampusFit Club</title>
+<link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- Side navigation-->
+  <nav class="side-nav">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main content wrapper-->
+  <div class="content">
+
+    <!-- Banner with transparent text overlay -->
+    <section id="about" class="banner">
+      <img src="gym.jpg" alt="Club banner">
+      <div class="banner-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Stronger Together, Fitter Forever</p>
+      </div>
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>KampusFit is a student-run fitness club offering group workouts,
+          nutrition talks, and friendly competitions to help every member
+          build a healthier lifestyle on campus.</p>
+      </div>
+    </section>
+
+    <!-- Coach profile card -->
+    <section id="coach" class="coach-section">
+      <h2>Meet the Coach</h2>
+      <div class="profile-card">
+        <img src="tom.jpg" alt="Coach photo" class="profile-img">
+        <h3>Coach Tom</h3>
+        <p class="title">Head Fitness Coach</p>
+        <p class="desc">Certified trainer with 8 years of experience and a friendly, approachable coaching style.</p>
+        <div class="social-links">
+          <a href="#ig">Instagram</a>
+          <a href="#fb">Facebook</a>
+          <a href="#tt">TikTok</a>
+        </div>
+        <button class="contact-btn">Contact</button>
+      </div>
+    </section>
+
+    <!-- Sign-up form -->
+    <section id="join" class="join-section">
+      <img src="https://picsum.photos/id/1041/1600/900" alt="Join background" class="join-bg">
+
+      <div class="form-wrapper">
+        <h2>Join the Club</h2>
+
+        <!-- Progress bar  -->
+        <div class="progress-container">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <p id="progressText">0% completed</p>
+
+        <form id="signupForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required>
+
+          <label for="activity">Preferred Activity</label>
+          <select id="activity" name="activity" required>
+            <option value="">-- Select an activity --</option>
+            <option value="gym">Gym Training</option>
+            <option value="yoga">Yoga</option>
+            <option value="running">Running Club</option>
+            <option value="swimming">Swimming</option>
+          </select>
+
+          <button type="submit">Sign Up</button>
+        </form>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>

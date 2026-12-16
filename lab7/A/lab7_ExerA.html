@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!-- Error 1 (Line 8): .banner should be position: relative so the banner text can be positioned inside it. -->
+    <!-- Error 2 (Line 12): The background color is fully solid; it should use rgba() to be transparent. -->
+    <!-- Error 3 (Line 39): It looks for class "slides" but the slides are actually class "slide". -->
+    <!-- Error 4 (Line 44): The slide counter logic is wrong and skips the first slide / goes out of range. -->
+    <!-- Error 5 (Line 46): setTimeout(showSlides(), 3000) runs the function immediately instead of after 3 seconds; it should be setTimeout(showSlides, 3000). -->
+    <!-- Error 6 (Line 51): getElementById("Join") is wrong case; the button's id is "join". -->
+    <!-- Error 7 (Line 54): The progress bar width is missing the "%" unit. -->
+    <!-- Error 8 (Line 58): querySelector("collapsible") is missing the dot for a class selector; it should be ".collapsible". -->
+    <!-- Error 9 (Line 61): if (panel.style.display = "block") uses = instead of ===, so it's always true. -->
+    
+    <div class="sidenav">
+        <a href="#banner">Home</a>
+        <a href="#progress">Progress</a>
+        <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="main-content">
+        <div class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </div>
+    <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+    <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+    <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+    
+    
+    <h2 id="progress">Volunteer Registration Progress</h2>
+    <div class="progress-container">
+        <div class="progress-bar" id="bar"></div>
+    </div>
+    <button id="join">Join as Volunteer</button>
+    <button id="reset">Reset</button>
+    <p id="fullMsg"></p>
+
+    <h2 id="faq">Frequently Asked Questions</h2>
+    <button class="collapsible">Who can join?</button>
+    <div class="content"><p>All UMT students are welcome.</p></div>
+    
+    <button class="collapsible">Do I need experience?</button>
+    <div class="content"><p>No experience needed, just enthusiasm.</p></div>
+
+    <button class="collapsible">How do I get a certificate?</button>
+    <div class="content"><p>Certificates are issued after the event to all registered volunteers.</p></div>
+</div>
+<script src="lab7_ExerA.js"></script>
+</body>
+</html>

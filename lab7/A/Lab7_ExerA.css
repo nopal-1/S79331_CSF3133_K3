@@ -1,0 +1,91 @@
+/* base layout */
+body { font-family: Arial, sans-serif; margin: 0; }
+
+/* side navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 150px;
+  height: 100%;
+  background: #333;
+  padding-top: 20px;
+}
+.sidenav a {
+  display: block;
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+}
+.sidenav a:hover {
+  background: #4caf50; /*effect*/
+}
+
+/* push page content right */
+.main-content {
+  margin-left: 150px;
+  padding: 10px 20px;
+}
+
+/* smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* transparent text overlay */
+.banner { position: relative; }
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover; }
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  padding: 10px 20px;
+  background-color: rgba(0, 0, 0, 0.5); /* fixed: transparent overlay */
+}
+
+/* button margin*/
+#join, #reset {
+  margin-top: 10px;
+}
+
+/* slideshow */
+.slide { display: none; }
+.slide img {
+  width: 100%; 
+  height: 250px; 
+  object-fit: cover;
+}
+
+/* progress bar */
+.progress-container {
+  background: #e0e0e0;
+  height: 20px; }
+.progress-bar {
+  background: #4caf50;
+  height: 100%;
+  width: 0;
+  color: white;
+  text-align: center;
+  line-height: 20px; /* percentage text */
+}
+
+/* FAQ collapsible content */
+.content {
+  display: none;
+  padding: 10px;
+  background: #f1f1f1; 
+}
+
+.collapsible {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-top: 8px;
+  padding: 10px;
+  cursor: pointer;
+}
