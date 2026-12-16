@@ -13,7 +13,7 @@ body {
     color: #333;
 }
 
-/* ---------- Side Navigation ---------- */
+/* Side Navigation */
 .side-nav {
     position: fixed;
     top: 50%;
@@ -51,7 +51,7 @@ body {
     margin-left: 160px;
 }
 
-/* ---------- Shared section style ---------- */
+/* Shared section style */
 .panel {
     max-width: 700px;
     margin: 40px auto;
@@ -67,7 +67,7 @@ body {
     color: #1e3a5f;
 }
 
-/* ---------- 1. Transparent Image Text ---------- */
+/* Transparent Image Text */
 .hero {
     position: relative;
     height: 100vh;
@@ -104,7 +104,7 @@ body {
     font-size: 18px;
 }
 
-/* ---------- 5. Profile Card ---------- */
+/* Profile Card */
 .profile-card {
     width: 300px;
     max-width: 100%;
@@ -173,7 +173,7 @@ body {
     background: #333;
 }
 
-/* ---------- 6. Progress Bar ---------- */
+/* Progress Bar */
 .skill {
     margin-bottom: 20px;
     text-align: left;
@@ -234,7 +234,7 @@ body {
     to   { opacity: 1; }
 }
 
-/* ---------- 7. Collapsible ---------- */
+/* Collapsible */
 .collapsible {
     display: block;
     width: 100%;
@@ -269,7 +269,7 @@ body {
     margin-top: 10px;
 }
 
-/* ---------- 2. Form on Image ---------- */
+/* Form on Image */
 .form-section {
     position: relative;
     width: 100%;
@@ -333,7 +333,7 @@ body {
     background-color: #218838;
 }
 
-/* ---------- Responsive ---------- */
+/* Responsive */
 @media (max-width: 768px) {
     .side-nav {
         top: 0;
