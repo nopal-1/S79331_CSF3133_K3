@@ -1,0 +1,99 @@
+/* Brand colours */
+:root {
+  --brand-navy: #081c36;
+  --brand-teal: #0a5c64;
+  --brand-light: #5fd3d9;
+  --brand-accent: #ffb703;
+
+  --bs-primary: #0a5c64;
+  --bs-primary-rgb: 10, 92, 100;
+  --bs-link-color-rgb: 10, 92, 100;
+  --bs-link-hover-color-rgb: 8, 28, 54;
+  --bs-body-color: #1f2933;
+  --bs-body-color-rgb: 31, 41, 51;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--brand-navy);
+}
+.hero h1,
+.hero .lead {
+  color: #fff;
+}
+
+/* Navbar (override Lux text colours) */
+.navbar {
+  background-color: var(--brand-navy);
+}
+.navbar.navbar-dark .navbar-brand {
+  color: #fff;
+}
+.navbar.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.9);
+}
+.navbar.navbar-dark .navbar-nav .nav-link:hover,
+.navbar.navbar-dark .navbar-nav .nav-link:focus,
+.navbar.navbar-dark .navbar-nav .nav-link.active {
+  color: var(--brand-accent);
+}
+.navbar.navbar-dark .navbar-toggler {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.7);
+}
+.navbar.navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Buttons */
+.btn-primary {
+  --bs-btn-bg: var(--brand-accent);
+  --bs-btn-border-color: var(--brand-accent);
+  --bs-btn-color: var(--brand-navy);
+  --bs-btn-hover-bg: #e09f00;
+  --bs-btn-hover-border-color: #e09f00;
+  --bs-btn-hover-color: var(--brand-navy);
+  --bs-btn-active-bg: #e09f00;
+  --bs-btn-active-border-color: #e09f00;
+  --bs-btn-active-color: var(--brand-navy);
+}
+
+/* Hero */
+.hero {
+  background-image: linear-gradient(135deg, var(--brand-navy), var(--brand-teal));
+  background-size: cover;
+  color: #fff;
+}
+
+/* Cards */
+.card {
+  border-radius: 10px;
+  border: 1px solid #c9d3dd;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* Service icon */
+.icon-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--brand-teal);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+/* Footer */
+footer {
+  background-color: var(--brand-navy);
+  color: #fff;
+  padding: 24px 0;
+}
+footer a {
+  color: var(--brand-light);
+}

@@ -1,0 +1,87 @@
+/* Theme variables */
+:root {
+  --bs-primary: #6d28d9;
+  --bs-body-font-family: Inter, Arial, sans-serif;
+}
+
+/* Heading font (Google Font) */
+h1, h2, h3, .navbar-brand {
+  font-family: Montserrat, Arial, sans-serif;
+}
+
+/* Paragraph spacing */
+p {
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #6d28d9;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+/* Current link */
+.navbar .nav-link.active {
+  color: #fbbf24;
+}
+
+/* Header background */
+.hero {
+  background-image: linear-gradient(135deg, #1e1b4b, #6d28d9);
+  background-size: cover;
+  color: #fff;
+}
+
+/* Buttons */
+.btn-primary {
+  --bs-btn-bg: #fbbf24;
+  --bs-btn-border-color: #fbbf24;
+  --bs-btn-color: #1e1b4b;
+  --bs-btn-hover-bg: #f59e0b;
+  --bs-btn-hover-border-color: #f59e0b;
+  --bs-btn-hover-color: #1e1b4b;
+  --bs-btn-active-bg: #f59e0b;
+  --bs-btn-active-border-color: #f59e0b;
+  --bs-btn-active-color: #1e1b4b;
+}
+
+/* Product cards */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Card pictures */
+.pic {
+  height: 150px;
+  object-fit: cover;
+}
+
+.pic-1 {
+  background-image: linear-gradient(135deg, #c4b5fd, #6d28d9);
+}
+
+.pic-2 {
+  background-image: linear-gradient(135deg, #fbbf24, #6d28d9);
+}
+
+.pic-3 {
+  background-image: linear-gradient(135deg, #a5b4fc, #1e1b4b);
+}
+
+/* Footer */
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
