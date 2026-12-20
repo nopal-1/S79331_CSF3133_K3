@@ -1,7 +1,7 @@
-// Behaviour 1: footer year updates automatically
+//footer year updates automatically
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Behaviour 2: close the mobile menu after a link or button is tapped
+// close the mobile menu after a link or button is tapped
 const menu = document.getElementById("mainMenu");
 menu.querySelectorAll(".nav-link, .btn").forEach((item) => {
   item.addEventListener("click", () => {
@@ -11,7 +11,7 @@ menu.querySelectorAll(".nav-link, .btn").forEach((item) => {
   });
 });
 
-// Behaviour 3: highlight the nav link of the section on screen
+// highlight the nav link of the section on screen
 const links = document.querySelectorAll(".navbar .nav-link");
 const sections = ["home", "about", "rooms", "contact"].map((id) => document.getElementById(id));
 
